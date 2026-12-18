@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Color System — Warm Ivory, Espresso Charcoal & Muted Bronze-Brass */
+  --color-ivory: #FAF8F4;
+  --color-parchment: #F3EFE8;
+  --color-studio: #F4F0E8;
+  --color-alabaster: #FFFFFF;
+  --color-espresso: #1E1B18;
+  --color-umber: #2C2723;
+  --color-taupe: #5C544B;
+  --color-stone: #83796E;
+  --color-linen: #E5DFD5;
+  --color-sandstone: #D1C7B8;
+  --color-bronze: #8E6D45;
+  --color-bronze-dark: #745735;
+  --color-champagne: #F0E8DC;
+  --color-forest: #3F5B48;
+  --color-oxblood: #8A3D36;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Border Radii — Restrained Luxury */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-espresso);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: var(--color-espresso);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-bronze);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-sandstone);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-stone);
+}
+
+/* Utility classes for editorial luxury details */
+.editorial-container {
+  width: 100%;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .editorial-container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .editorial-container {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+.overline-label {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-bronze);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--color-espresso);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.9rem 1.75rem;
+  border: 1px solid var(--color-espresso);
+  transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-bronze);
+  border-color: var(--color-bronze);
+  color: var(--color-alabaster);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  color: var(--color-espresso);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.9rem 1.75rem;
+  border: 1px solid var(--color-espresso);
+  transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-espresso);
+  color: var(--color-ivory);
+}
+
+.btn-subtle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-espresso);
+  border-bottom: 1px solid var(--color-espresso);
+  padding-bottom: 0.25rem;
+  transition: color 200ms ease, border-color 200ms ease;
+}
+
+.btn-subtle:hover {
+  color: var(--color-bronze);
+  border-color: var(--color-bronze);
+}
